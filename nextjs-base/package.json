@@ -14,7 +14,7 @@
     "format": "prettier --write .",
     "sync:types": "node scripts/sync-types-from-strapi.js",
     "test": "vitest",
-    "prepare": "husky",
+    "prepare": "cd .. && husky nextjs-base/.husky",
     "vercel:login": "vercel login",
     "vercel:logs": "vercel logs --since 5m --limit 200"
   },
